@@ -21,11 +21,23 @@ A Windows launcher that keeps several Claude accounts signed in at the same time
 
 **[Download for Windows](https://github.com/histuan/Claude-Launcher/releases/latest)** · [Changelog](https://github.com/histuan/Claude-Launcher/blob/main/CHANGELOG.md)
 
+## Game project
+
+### [Lorax: Deforestationders](https://github.com/histuan/lorax-space-invaders)
+
+![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white) ![GDScript](https://img.shields.io/badge/GDScript-355570?logo=godotengine&logoColor=white)
+
+A Space Invaders-style arcade shooter made in Godot 4, themed around *The Lorax*: you play an unpaid intern who must destroy the last trees in the universe.
+
+- Wave system with progressive difficulty, armored aliens and corner snipers
+- Boss fight against the Lorax, chainsaw power-up, heart pickups and destructible shields
+- Original pixel art and sound effects, screen shake, hit-stop and an animated title screen
+- A new final boss fight is in progress on the `boss-battle` branch
+
 ## Other projects
 
 Most of my other projects are in the [projects](https://github.com/histuan/projects) repository:
 
-- [Lorax: Deforestationders](https://github.com/histuan/projects/tree/main/lorax-space-invaders): Space Invaders-style game made in Godot, with waves, a boss fight, power-ups and lots of deforestation.
 - [Matrix Calculator](https://github.com/histuan/projects/tree/main/Calculadora-De-Matriz): linear algebra with matrices and vectors in Java, including Gaussian elimination
 - [Web development](https://github.com/histuan/projects/tree/main/web-development): front-end projects and Frontend Mentor challenges in HTML, CSS and JavaScript, like a video site home page clone, all live on GitHub Pages
 - [Grade Calculator](https://github.com/histuan/projects/tree/main/calculadoraDeNotas): terminal program in JavaScript that calculates class averages
