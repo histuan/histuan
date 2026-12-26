@@ -12,7 +12,7 @@ I'm a Computer Science student at Universidade de Fortaleza (UNIFOR), in Fortale
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-A hub for labs with several 3D printers. It connects different printers, over the network or USB, and everyone in the lab shares and controls them from one place. It keeps the print queue, checks each file against the printer's limits before printing, and records who printed what. For now it runs with simulated printers.
+A hub for individuals and labs with several 3D printers. I started it for LAPIN, UNIFOR's research and innovation lab, and it has since grown into a standalone project. It connects different printers, over the network or USB, and everyone shares and controls them from one place. It keeps the print queue, checks each file against the printer's limits before printing, and records who printed what. For now it runs with simulated printers.
 
 ### [Multi-Account Launcher for Claude](https://github.com/histuan/Claude-Launcher)
 
