@@ -1,54 +1,46 @@
 # Hi, I'm Thiago Uchoa
 
-I'm a Computer Science student at Universidade de Fortaleza (UNIFOR), in Fortaleza, Brazil. I build web and desktop apps with TypeScript, React and Node.js, and games in Godot. I also compete in UNIFOR's competitive programming group, where I'm in the top 3 of the ranking.
+I'm a Computer Science student at Universidade de Fortaleza (UNIFOR), in Fortaleza, Brazil. I like web development, desktop apps, games and competitive programming.
 
-I'm looking for a software development internship. You can reach me on [LinkedIn](https://www.linkedin.com/in/thiago-uchoa-gomes/) or at [thiagougbr@gmail.com](mailto:thiagougbr@gmail.com).
+## Tech stack
 
-<img src="https://skillicons.dev/icons?i=ts,react,nodejs,js,html,css,vite,sqlite,electron,c,py,java,godot,git,githubactions,linux&perline=16" alt="TypeScript, React, Node.js, JavaScript, HTML, CSS, Vite, SQLite, Electron, C, Python, Java, Godot, Git, GitHub Actions and Linux">
+<img src="https://skillicons.dev/icons?i=ts" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=react" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=electron" alt="Electron" title="Electron" /> <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" title="JavaScript" /> <img src="https://skillicons.dev/icons?i=html" alt="HTML" title="HTML" /> <img src="https://skillicons.dev/icons?i=css" alt="CSS" title="CSS" /> <img src="https://skillicons.dev/icons?i=c" alt="C" title="C" /> <img src="https://skillicons.dev/icons?i=py" alt="Python" title="Python" /> <img src="https://skillicons.dev/icons?i=java" alt="Java" title="Java" /> <img src="https://skillicons.dev/icons?i=godot" alt="Godot" title="Godot" /> <img src="https://skillicons.dev/icons?i=git" alt="Git" title="Git" />
 
-## Seal Print Hub
+## Projects
 
-[![CI](https://github.com/histuan/hub-impressora/actions/workflows/ci.yml/badge.svg)](https://github.com/histuan/hub-impressora/actions/workflows/ci.yml)
+### [Seal Print Hub](https://github.com/histuan/hub-impressora)
 
-[Repository](https://github.com/histuan/hub-impressora) · React, TypeScript, Node.js, Fastify, SQLite
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-5FA04E?logo=nodedotjs&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
-<a href="https://github.com/histuan/hub-impressora"><img src="images/print-hub.png" alt="Print hub upload screen: a G-code file with its checks and the button to confirm the bed is empty" width="640"></a>
+A hub for labs with several 3D printers. It connects different printers, over the network or USB, and everyone in the lab shares and controls them from one place. It keeps the print queue, checks each file against the printer's limits before printing, and records who printed what. For now it runs with simulated printers.
 
-A web dashboard that puts network and USB 3D printers on one screen, made to run on a Raspberry Pi 4. It checks each file against the printer's size and temperature limits, keeps a print queue, and refuses to start until someone confirms the bed is empty.
+### [Multi-Account Launcher for Claude](https://github.com/histuan/Claude-Launcher)
 
-USB printing runs in its own process, so updating the website doesn't stop a print. The project has 362 automated tests. So far it runs with simulated printers; the tests on real ones come next.
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white) ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white)
 
-## Multi-Account Launcher for Claude
+A Windows app that keeps several Claude accounts signed in at the same time, each one in its own window. You can open them side by side and move memories from one account to another. [Download for Windows](https://github.com/histuan/Claude-Launcher/releases/latest)
 
-[![Latest release](https://img.shields.io/github/v/release/histuan/Claude-Launcher?label=latest%20release&color=d97757)](https://github.com/histuan/Claude-Launcher/releases/latest) [![CI](https://github.com/histuan/Claude-Launcher/actions/workflows/claude-launcher.yml/badge.svg)](https://github.com/histuan/Claude-Launcher/actions/workflows/claude-launcher.yml)
+### Esquadrão Espuma
 
-[Repository](https://github.com/histuan/Claude-Launcher) · [Download for Windows](https://github.com/histuan/Claude-Launcher/releases/latest) · TypeScript, Electron
+![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white) ![GDScript](https://img.shields.io/badge/GDScript-355570?logo=godotengine&logoColor=white)
 
-<a href="https://github.com/histuan/Claude-Launcher"><img src="images/launcher.png" alt="The launcher with three account cards: Main, Work and Personal" width="560"></a>
+Hordes of germs took over the park, and you fight them with cleaning products. You move, the weapons aim on their own, and each level brings a choice of upgrades. There are three characters, 12 weapons and up to 500 enemies on screen. It's still in development, so the repository is private for now.
 
-An unofficial Windows app that keeps several Claude accounts signed in at the same time, each in its own window of the official desktop app. It also moves memories from one account to another and updates itself from GitHub Releases.
+### [Lorax: Deforestationders](https://github.com/histuan/lorax-space-invaders)
 
-GitHub Actions builds the installer and publishes each version. There are 301 automated tests, plus interface tests in Playwright with accessibility checks.
+![Godot](https://img.shields.io/badge/Godot-478CBF?logo=godotengine&logoColor=white) ![GDScript](https://img.shields.io/badge/GDScript-355570?logo=godotengine&logoColor=white)
 
-## Esquadrão Espuma
+A Space Invaders-style shooter where you play an unpaid intern who must destroy the last trees in the universe. It has armored aliens, a chainsaw power-up and a boss fight against the Lorax.
 
-Private repository while it's in development · Godot 4.7, GDScript
+## Other projects
 
-<img src="images/esquadrao-espuma.gif" alt="A bottle of alcohol falls on a crowd of germs and sets the screen on fire" width="576">
+- [Matrix Calculator](https://github.com/histuan/projects/tree/main/Calculadora-De-Matriz): linear algebra in Java, including Gaussian elimination
+- [Web development](https://github.com/histuan/projects/tree/main/web-development): front-end projects and Frontend Mentor challenges
+- [Beecrowd solutions](https://github.com/histuan/BeeCrowd): algorithm problems in C, JavaScript and Python
 
-A pixel art survivors game about fighting germs with cleaning products, with 12 weapons and up to 500 enemies on screen. I made the first version for a college event in November 2026 and kept working on it. A bot plays full matches to catch bugs before I do.
+## Contact
 
-Most sprites are from [Ninja Adventure](https://pixel-boy.itch.io/ninja-adventure-asset-pack) (CC0).
+<a href="https://www.linkedin.com/in/thiago-uchoa-gomes/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" align="left" /></a>
 
-## How I use AI
-
-I write code with AI agents, mostly Claude Code. The print hub and the launcher have instructions for the agents in the repository, and the work is split into small phases. In the launcher, a second model reviews each pull request, and I test it on my PC before merging.
-
-One example from the launcher: a review found that pressing "I'm signed in" without signing in could replace a working account with a signed-out one. The fix keeps the old account folder until the new one is confirmed, and there is now a test for each case. The process is described in [DEVELOPMENT.md](https://github.com/histuan/Claude-Launcher/blob/main/docs/DEVELOPMENT.md).
-
-## More projects
-
-- [Lorax: Deforestationders](https://github.com/histuan/lorax-space-invaders): a Space Invaders-style game in Godot where you play an unpaid intern who has to destroy the last trees in the universe.
-- [Matrix calculator](https://github.com/histuan/projects/tree/main/Calculadora-De-Matriz): linear algebra in Java, with Gaussian elimination.
-- [Web development](https://github.com/histuan/projects/tree/main/web-development): pages and Frontend Mentor challenges in HTML, CSS and JavaScript.
-- [Beecrowd solutions](https://github.com/histuan/BeeCrowd): algorithm problems solved in C, JavaScript and Python.
+[linkedin.com/in/thiago-uchoa-gomes](https://www.linkedin.com/in/thiago-uchoa-gomes/)<br>
+[thiagougbr@gmail.com](mailto:thiagougbr@gmail.com)
