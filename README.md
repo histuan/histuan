@@ -42,5 +42,5 @@ A Space Invaders-style shooter where you play an unpaid intern who must destroy 
 
 <a href="https://www.linkedin.com/in/thiago-uchoa-gomes/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" title="LinkedIn" align="left" /></a>
 
-+55 85 99853-8449
++55 85 99853-8449<br>
 [thiagougbr@gmail.com](mailto:thiagougbr@gmail.com)
